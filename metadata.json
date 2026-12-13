@@ -1,0 +1,6 @@
+{
+  "name": "আলোকিত লালমনিরহাট",
+  "description": "লালমনিরহাট জেলার প্রকৃতি, ঐতিহ্য, সংস্কৃতি ও স্থানীয় অনুষ্ঠানের ছবি এবং ভিডিও শেয়ার করার বাংলা কমিউনিটি প্ল্যাটফর্ম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
